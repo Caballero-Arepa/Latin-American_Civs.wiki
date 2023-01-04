@@ -61,5 +61,36 @@
 - Tiuna
 # Casillas
 - Vigilance Post
+![Vigilance Post](https://user-images.githubusercontent.com/78449553/210670167-affb045f-8bbc-4c41-a69e-118035d22662.png)
+![Vigilance Post](https://user-images.githubusercontent.com/78449553/210670352-6fab05ef-3abf-43a0-9e0d-ec3787ab417b.png)
+
 - Coffee Hacienda
+![Coffee Hacienda](https://user-images.githubusercontent.com/78449553/210670338-ab5ebf99-aba7-424b-b97a-a20535732b8d.png)
+![Coffee Hacienda-Industrial era](https://user-images.githubusercontent.com/78449553/210670340-6b244075-ae5f-4872-ae16-1cd58b67ceaf.png)
+
+- Capybara
+![Capybara](https://user-images.githubusercontent.com/78449553/210670041-5a11cbf3-7d3c-4914-968d-b3b4f0083bb9.png)
+![Capybara+Pasture](https://user-images.githubusercontent.com/78449553/210670047-7f642ee7-367f-4db8-83ad-cb2d8a1b7b83.png)
+![Capybara](https://user-images.githubusercontent.com/78449553/210670270-459b41c3-170b-43b1-82eb-4aa5d37d1df5.png)
+![Capybara2](https://user-images.githubusercontent.com/78449553/210670284-86be35fe-6b62-415b-a481-ef6547b0fc37.png)
+![Capybara+Pasture](https://user-images.githubusercontent.com/78449553/210670299-5649c306-9c56-41aa-b386-25aba6b36558.png)
+![Capybara+Pasture2](https://user-images.githubusercontent.com/78449553/210670300-c873a354-dae0-4182-8b36-a2853103763e.png)
+![Capybara+Pasture3](https://user-images.githubusercontent.com/78449553/210670302-8cb45595-9540-4561-8969-af899b36af60.png)
+
+- Cocoa
+![Cocoa](https://user-images.githubusercontent.com/78449553/210670181-1281ee74-ca51-4e07-9a60-9132e8c7c171.png)
+![Cocoa](https://user-images.githubusercontent.com/78449553/210670368-f5faa885-ba4c-4f5c-9ee9-c20f082bf07b.png)
+![Cocoa+Plantation](https://user-images.githubusercontent.com/78449553/210670371-c4399a7d-7720-42a2-8b80-d714373502b5.png)
+
+- Coffee
+![Coffee](https://user-images.githubusercontent.com/78449553/210670196-eb08ed1c-be11-4641-b51e-1bf96b37620a.png)
+![Coffee](https://user-images.githubusercontent.com/78449553/210670379-20ab826b-bebe-4ac2-b2c9-0e43e47da626.png)
+![Coffee+Plantation](https://user-images.githubusercontent.com/78449553/210670381-f7aaad0d-204f-4f58-8b32-9f3ae778b879.png)
+
+- Rubber
+![Rubber](https://user-images.githubusercontent.com/78449553/210670210-25962b2b-3eba-4144-8def-d537720032d9.png)
+![Rubber+Lumber mill](https://user-images.githubusercontent.com/78449553/210670225-fa800fc0-921d-4371-93a8-1c9e9fd3fdcd.png)
+![Rubber](https://user-images.githubusercontent.com/78449553/210670396-c8ce91df-eb20-495a-9cb8-c5b731398409.png)
+![Rubber+Lumber mill](https://user-images.githubusercontent.com/78449553/210670398-26a235eb-e829-409b-ad48-bcd0eb851c66.png)
+
 ## Casillas del 3&4
