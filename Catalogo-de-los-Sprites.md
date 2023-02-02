@@ -13,7 +13,7 @@
 
 - Jungla
 ![JunglaFH](https://user-images.githubusercontent.com/78449553/210665830-716b563a-f1a6-4d6c-a9be-06fccb0b4e2f.png)
-![JunglaAU](https://user-images.githubusercontent.com/78449553/215653971-ecd32663-651a-4ba4-be1a-08cc08c0a102.png)
+![Jung](https://user-images.githubusercontent.com/78449553/215653971-ecd32663-651a-4ba4-be1a-08cc08c0a102.png)
 
 
 - Campesino Patriota
