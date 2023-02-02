@@ -29,12 +29,16 @@
 ... it's a plane...
 - Aca Yboty
 ![Aca YbotyFH](https://user-images.githubusercontent.com/78449553/210666009-02eb5f73-dd55-4175-8c25-040ecce838ca.png)
+![Aca Yboty AU](https://user-images.githubusercontent.com/78449553/216212206-c15ce685-430b-42e1-b76c-0a8ceb08c8d2.png)
+
 
 - Peruvian Legion
 ![Peruvian LegionFH](https://user-images.githubusercontent.com/78449553/210666033-b92f762c-dd80-40f3-be89-2c5402817dfd.png)
 
 - Patriot Army
 ![Patriot Army](https://user-images.githubusercontent.com/78449553/210666085-3e39a794-bcbf-47ed-b812-c6205dc41b1a.png)
+![PapagayoAU](https://user-images.githubusercontent.com/78449553/216212271-457b1a9b-212e-4676-9b76-e702e7b498c2.png)
+
 
 - Mixed Militia
 ![Mixed Militia](https://user-images.githubusercontent.com/78449553/210666101-beb23982-1aaa-4500-a579-311a9a34721e.png)
