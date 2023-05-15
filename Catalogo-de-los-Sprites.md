@@ -1,6 +1,8 @@
 # Unidades
 - Gaucho
 ![GauchoFH](https://user-images.githubusercontent.com/78449553/210665626-8668991f-6fe7-403e-9efa-8deb01f5d6a7.png)
+![GauchoAU](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/e7f1dbf3-74be-48e7-9f0a-9f94d214ef45)
+
 
 - Colorado
 ![ColoradoFH](https://user-images.githubusercontent.com/78449553/210665777-6eee5f05-51f4-474f-9ecc-11cb732844a5.png)
