@@ -42,9 +42,13 @@
 ![PapagayoAU](https://user-images.githubusercontent.com/78449553/216212271-457b1a9b-212e-4676-9b76-e702e7b498c2.png)
 
 
-- Mixed Militia
-![Mixed Militia](https://user-images.githubusercontent.com/78449553/210666101-beb23982-1aaa-4500-a579-311a9a34721e.png)
-![Mixed Militia-2](https://user-images.githubusercontent.com/78449553/210666115-f8275351-3488-4a51-a4f7-5148c1762545.png)
+- Llanero
+![Llanero AU](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/7cf9f237-a159-4328-b5fb-d193cf96fa5e)
+
+
+- Llanero Patrol
+![Llanero Patrol AU](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/34cf90a2-bec6-472f-ba17-790d2b5ffdaa)
+
 
 ## Unidades del 3&4
 - Pucara
