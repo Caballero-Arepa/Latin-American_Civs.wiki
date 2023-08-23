@@ -43,19 +43,21 @@
 
 
 - Llanero
-![Llanero AU](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/7cf9f237-a159-4328-b5fb-d193cf96fa5e)
+![Llanero](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/9239d401-de19-41fa-88bb-207b8ec158ee)
 
 
 - Llanero Patrol
-![Llanero Patrol AU](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/34cf90a2-bec6-472f-ba17-790d2b5ffdaa)
+![Llanero Patrol](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/eceba76c-d7e8-43e0-a813-876bcc4910e1)
 
+- Great General Style for Ecuador, Colombia and Venezuela
+![Great General-Colombia](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/3f419ed7-5387-45e1-b00e-9ed1f894bfd2)
 
 ## Unidades del 3&4
 - Pucara
 - Bandeirante
 - Buin
-- Llanero
-![Llanero](https://user-images.githubusercontent.com/78449553/210667854-6422b522-5b9a-4d4f-a793-4ba3d0df43a3.png)
+- Llanero Fighter
+![Llanero fighter](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/30c90afc-6335-4c66-af73-71eaceac4f0f)
 
 - BAE
 - Macheteer
@@ -70,7 +72,9 @@
 - Rabona
 ![Rabona](https://user-images.githubusercontent.com/78449553/210669858-fec0877e-d2c5-497c-8d93-0006e48ce688.png)
 
-- Tiuna
+- Libertador
+![Libertador](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/124a404e-c957-428a-b344-27ba638afb0c)
+
 # Casillas
 - Vigilance Post
 ![Vigilance Post](https://user-images.githubusercontent.com/78449553/210670167-affb045f-8bbc-4c41-a69e-118035d22662.png)
