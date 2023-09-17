@@ -22,9 +22,7 @@
 ![Campesino PatriotaFH](https://user-images.githubusercontent.com/78449553/210665853-bcbbd4c6-da33-4a74-ad33-84399daade29.png)
 
 - Guerrillero
-![GuerrillaFH](https://user-images.githubusercont
-![GuerrilleroAU](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/33f7b6c0-4e12-4db3-8727-69c8230e84a3)
-ent.com/78449553/210668107-519096c8-04fa-4a36-907e-2d05ce542862.png)
+![GuerrillaFH](https://user-images.githubusercontent.com/78449553/210668107-519096c8-04fa-4a36-907e-2d05ce542862.png)![GuerrilleroAU](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/33f7b6c0-4e12-4db3-8727-69c8230e84a3)
 
 - Tarqui Grenadiers
 ![Tarqui GrenadierFH](https://user-images.githubusercontent.com/78449553/210665904-fbd43c86-df8c-4bbf-a140-cd244ff6713f.png)
