@@ -41,6 +41,7 @@
 ![Patriot Army](https://user-images.githubusercontent.com/78449553/210666085-3e39a794-bcbf-47ed-b812-c6205dc41b1a.png)
 ![PapagayoAU](https://user-images.githubusercontent.com/78449553/216212271-457b1a9b-212e-4676-9b76-e702e7b498c2.png)
 
+- Lenca Chieftain
 
 - Llanero
 ![Llanero](https://github.com/Caballero-Arepa/Latin-American_Civs/assets/78449553/9239d401-de19-41fa-88bb-207b8ec158ee)
@@ -110,3 +111,9 @@
 ![Rubber+Lumber mill](https://user-images.githubusercontent.com/78449553/210670398-26a235eb-e829-409b-ad48-bcd0eb851c66.png)
 
 ## Casillas del 3&4
+
+- Guri Reservoir
+
+- Yoro Fish Rain
+
+- Lancetilla Garden
